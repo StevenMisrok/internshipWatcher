@@ -912,8 +912,8 @@
     "url": "https://go.vansh.nyc/fe"
   },
   "https://go.vansh.nyc/ff": {
-    "title": "Data Science Intern, Core Telematics",
-    "url": "https://go.vansh.nyc/ff"
+    "title": "Data Analytics Intern",
+    "url": "https://go.vansh.nyc/Ff"
   },
   "https://go.vansh.nyc/fm": {
     "title": "Data Science Intern, Innovation & Technology",
@@ -3700,12 +3700,12 @@
     "url": "https://go.vansh.nyc/1n0"
   },
   "https://go.vansh.nyc/1n1": {
-    "title": "Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1n1"
+    "title": "Global Markets Technical Analyst Intern",
+    "url": "https://go.vansh.nyc/1N1"
   },
   "https://go.vansh.nyc/1n3": {
-    "title": "AI Kernel Engineer Intern",
-    "url": "https://go.vansh.nyc/1n3"
+    "title": "Engineering AI Analytics for Robotics Intern",
+    "url": "https://go.vansh.nyc/1N3"
   },
   "https://go.vansh.nyc/1n6": {
     "title": "Software Engineer Intern",
@@ -3784,8 +3784,8 @@
     "url": "https://go.vansh.nyc/1nL"
   },
   "https://go.vansh.nyc/1nm": {
-    "title": "IT Software Engineer Intern",
-    "url": "https://go.vansh.nyc/1nM"
+    "title": "Security Architecture, Engineering and Operations Intern",
+    "url": "https://go.vansh.nyc/1Nm"
   },
   "https://go.vansh.nyc/1no": {
     "title": "College to Corporate Investment Systems Intern",
@@ -5300,8 +5300,8 @@
     "url": "https://go.vansh.nyc/1L5"
   },
   "https://go.vansh.nyc/1ll": {
-    "title": "Agentic Analytics & Data Intern",
-    "url": "https://go.vansh.nyc/1Ll"
+    "title": "Markets Analyst Intern, Quantitative Analysis",
+    "url": "https://go.vansh.nyc/1LL"
   },
   "https://go.vansh.nyc/1lv": {
     "title": "Markets Quantitative Analyst Intern",
@@ -5314,5 +5314,29 @@
   "https://go.vansh.nyc/1m2": {
     "title": "BI & AI Analyst Intern",
     "url": "https://go.vansh.nyc/1M2"
+  },
+  "https://go.vansh.nyc/1mg": {
+    "title": "Engineer/Analyst Intern, ISRT and BMC2 Applications",
+    "url": "https://go.vansh.nyc/1Mg"
+  },
+  "https://go.vansh.nyc/1mi": {
+    "title": "Analytics Intern",
+    "url": "https://go.vansh.nyc/1Mi"
+  },
+  "https://go.vansh.nyc/1mm": {
+    "title": "Data Engineer I Intern",
+    "url": "https://go.vansh.nyc/1Mm"
+  },
+  "https://go.vansh.nyc/1mw": {
+    "title": "Database Analyst Co-op",
+    "url": "https://go.vansh.nyc/1Mw"
+  },
+  "https://go.vansh.nyc/1n4": {
+    "title": "Data Science Analyst Co-op, Audit AI & Analytics",
+    "url": "https://go.vansh.nyc/1N4"
+  },
+  "https://go.vansh.nyc/1n5": {
+    "title": "Data Governance Engineer Intern",
+    "url": "https://go.vansh.nyc/1N5"
   }
 }
