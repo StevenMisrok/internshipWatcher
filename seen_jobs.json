@@ -4124,12 +4124,12 @@
     "url": "https://go.vansh.nyc/1S9"
   },
   "https://go.vansh.nyc/1sa": {
-    "title": "Hardware Engineering Intern",
-    "url": "https://go.vansh.nyc/1sa"
+    "title": "Data Science Intern",
+    "url": "https://go.vansh.nyc/1SA"
   },
   "https://go.vansh.nyc/1sb": {
-    "title": "Embedded Software Engineering Intern",
-    "url": "https://go.vansh.nyc/1sb"
+    "title": "Software Engineering Intern, Ground & Operations",
+    "url": "https://go.vansh.nyc/1SB"
   },
   "https://go.vansh.nyc/1sf": {
     "title": "Machine Learning Engineering Intern, Recommendation Systems",
@@ -4148,8 +4148,8 @@
     "url": "https://go.vansh.nyc/1sx"
   },
   "https://go.vansh.nyc/1sz": {
-    "title": "Artificial Intelligence/Machine Learning Intern",
-    "url": "https://go.vansh.nyc/1sz"
+    "title": "Data Science Intern",
+    "url": "https://go.vansh.nyc/1Sz"
   },
   "https://go.vansh.nyc/1se": {
     "title": "Software Engineer Embedded Systems I Intern",
@@ -4176,8 +4176,8 @@
     "url": "https://go.vansh.nyc/1sW"
   },
   "https://go.vansh.nyc/1t0": {
-    "title": "Software Developer Intern",
-    "url": "https://go.vansh.nyc/1t0"
+    "title": "AI Developer Intern, Finance",
+    "url": "https://go.vansh.nyc/1T0"
   },
   "https://go.vansh.nyc/1t4": {
     "title": "IT Analytics Intern",
@@ -5442,5 +5442,9 @@
   "https://go.vansh.nyc/1sl": {
     "title": "Data Integration Developer Intern",
     "url": "https://go.vansh.nyc/1Sl"
+  },
+  "https://go.vansh.nyc/1t6": {
+    "title": "Data Analyst Intern",
+    "url": "https://go.vansh.nyc/1T6"
   }
 }
