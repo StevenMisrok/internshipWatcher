@@ -5560,8 +5560,8 @@
     "url": "https://go.vansh.nyc/20a"
   },
   "https://go.vansh.nyc/20e": {
-    "title": "Engineering Analytics Intern",
-    "url": "https://go.vansh.nyc/20e"
+    "title": "Strategy & Data Analyst Intern",
+    "url": "https://go.vansh.nyc/20E"
   },
   "https://go.vansh.nyc/20t": {
     "title": "Data Analytics Intern",
@@ -5910,5 +5910,25 @@
   "https://go.vansh.nyc/26z": {
     "title": "Strategic Student Program Software Development Intern",
     "url": "https://go.vansh.nyc/26z"
+  },
+  "https://go.vansh.nyc/26d": {
+    "title": "Data Science Intern",
+    "url": "https://go.vansh.nyc/26D"
+  },
+  "https://go.vansh.nyc/26e": {
+    "title": "Engineer Intern, Infrastructure, Data Foundry",
+    "url": "https://go.vansh.nyc/26E"
+  },
+  "https://go.vansh.nyc/26k": {
+    "title": "Data Analytics Associate Intern",
+    "url": "https://go.vansh.nyc/26K"
+  },
+  "https://go.vansh.nyc/26q": {
+    "title": "Data & Reporting Analyst Intern",
+    "url": "https://go.vansh.nyc/26Q"
+  },
+  "https://go.vansh.nyc/26t": {
+    "title": "Product Analytics Intern",
+    "url": "https://go.vansh.nyc/26T"
   }
 }
